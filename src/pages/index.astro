@@ -1,0 +1,1204 @@
+---
+// Portada — adaptación del prototipo manual_web_apple.html con el currículo real.
+// Cambios respecto al prototipo: copy alineado al manual (4 partes + frontera),
+// espacio del <h1> corregido, footer sin el link residual a Webflow.
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : rawBase + '/';
+const u = (p) => base + p;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Notas de Machine Learning — De Data Analyst a ML Engineer</title>
+		<meta
+			name="description"
+			content="Manual completo de Machine Learning: Python, NumPy, pandas, 11 algoritmos a fondo, diseño experimental, métricas y la frontera donde la teoría se vuelve negocio."
+		/>
+	</head>
+	<body>
+		<div class="aurora"></div>
+		<div class="grain"></div>
+
+		<nav>
+			<div class="nav-in">
+				<a href={base} class="brand">Notas de ML <span>· De Data Analyst a ML Engineer</span></a>
+				<div class="nav-links">
+					<a href="#curriculum">Currículo</a>
+					<a href="#ideas">Investigación</a>
+					<a href="#negocio">Negocio</a>
+					<a href={u('frontera/')}>Frontera</a>
+					<a href={u('como-usar/')} class="nav-cta">Abrir el manual</a>
+				</div>
+			</div>
+		</nav>
+
+		<div class="wrap" id="top">
+			<!-- HERO -->
+			<header>
+				<div class="eyebrow">Manual · de los fundamentos a la frontera</div>
+				<h1><span class="line">De Data Analyst&nbsp;</span><span class="line grad">a ML Engineer.</span></h1>
+				<p class="lede">
+					Un solo cuerpo de conocimiento: de un bucle <span class="mono">for</span> en Python a
+					Transformers, ensambles y DBSCAN — con la matemática completa, todo el código ejecutado de
+					verdad, y la frontera donde esto se vuelve negocio.
+				</p>
+				<div class="cta-row">
+					<a href={u('como-usar/')} class="btn btn-primary">Abrir el manual →</a>
+					<a href="#negocio" class="btn btn-ghost">Teoría → negocio</a>
+				</div>
+				<div class="hero-stats">
+					<div class="stat"><div class="num">23</div><div class="lbl">Secciones</div></div>
+					<div class="stat"><div class="num">11</div><div class="lbl">Algoritmos a fondo</div></div>
+					<div class="stat">
+						<div class="num"><span class="accent">100%</span></div>
+						<div class="lbl">Código ejecutado de verdad</div>
+					</div>
+				</div>
+			</header>
+
+			<!-- CURRICULUM -->
+			<section id="curriculum">
+				<div class="reveal">
+					<div class="sec-eyebrow">El recorrido</div>
+					<h2 class="sec-title">Cuatro partes, un solo arco.</h2>
+					<p class="sec-sub">
+						Cada parte se sostiene sobre la anterior — de los cimientos de programación a los
+						algoritmos del curso, y de ahí a la frontera donde la teoría sigue abierta.
+					</p>
+				</div>
+
+				<div class="parts">
+					<a href={u('parte-a/')} class="card c-7 reveal"
+						><span class="dot" style="background:var(--accent-3)"></span>
+						<div class="pn">PARTE A</div>
+						<h3>Fundamentos del manual</h3>
+						<p>
+							El entorno reproducible y el stack completo: el Python que separa programar de copiar
+							y rezar, NumPy como motor numérico y pandas sin trampas.
+						</p>
+						<div class="tags">
+							<span class="tag">Python</span><span class="tag">POO</span><span class="tag">NumPy</span
+							><span class="tag">pandas</span>
+						</div></a
+					>
+					<a href={u('parte-b/')} class="card c-5 reveal"
+						><span class="dot" style="background:var(--accent)"></span>
+						<div class="pn">PARTE B</div>
+						<h3>Conceptos transversales</h3>
+						<p>
+							Lo que aplica a todo modelo: sesgo–varianza, diseño experimental sin fugas, métricas
+							que no mienten y regularización.
+						</p>
+						<div class="tags">
+							<span class="tag">bias-variance</span><span class="tag">data leakage</span
+							><span class="tag">métricas</span>
+						</div></a
+					>
+					<a href={u('parte-c/')} class="card c-7 reveal"
+						><span class="dot" style="background:var(--accent-2)"></span>
+						<div class="pn">PARTE C</div>
+						<h3>Los 11 algoritmos del curso</h3>
+						<p>
+							De regresión lineal a Transformers: cada algoritmo desde su intuición hasta su
+							matemática y su implementación — desde cero y con sklearn.
+						</p>
+						<div class="tags">
+							<span class="tag">supervisado</span><span class="tag">redes</span
+							><span class="tag">ensambles</span><span class="tag">clustering</span>
+						</div></a
+					>
+					<a href={u('parte-d/')} class="card c-5 reveal"
+						><span class="dot" style="background:var(--accent-warm)"></span>
+						<div class="pn">PARTE D</div>
+						<h3>Complementos y cierre</h3>
+						<p>
+							PCA y SVM, el caso integrador de churn de principio a fin, cheat sheet, ejercicios
+							resueltos, glosario y recetario.
+						</p>
+						<div class="tags">
+							<span class="tag">PCA</span><span class="tag">SVM</span><span class="tag">churn</span>
+						</div></a
+					>
+					<a href={u('frontera/')} class="card c-12 reveal"
+						><span class="dot" style="background:var(--accent-pink)"></span>
+						<div class="pn">EL CIERRE</div>
+						<h3>Frontera del conocimiento</h3>
+						<p>
+							Donde la teoría sigue abierta: inferencia causal en marketing, MMM bayesiano, pricing
+							algorítmico, forecasting fundacional, segmentación causal, double ML — y la capa
+							filosófica e interdisciplinar, de Hume y Pearl a la medición en psicología y ciencias
+							sociales. Siete áreas, 170+ fuentes verificadas una a una.
+						</p>
+						<div class="tags">
+							<span class="tag">causal ML</span><span class="tag">pricing</span
+							><span class="tag">forecasting</span><span class="tag">filosofía</span
+							><span class="tag">fuentes verificadas</span>
+						</div></a
+					>
+				</div>
+
+				<!-- DETALLE expandible de las 4 partes -->
+				<div class="detail reveal">
+					<div class="detail-head">El temario, sección por sección</div>
+					<details class="acc" open>
+						<summary
+							><span class="num">A</span><span class="ttl">Fundamentos del manual</span><span
+								class="chev">⌄</span
+							></summary
+						>
+						<div class="acc-body">
+							<p>
+								El cimiento sin el cual nada se sostiene: entorno reproducible, el lenguaje a nivel
+								ingeniero y los dos motores del stack de datos.
+							</p>
+							<div class="sub">
+								<a class="chip" href={u('parte-a/00-entorno/')}><b>0 · Entorno</b><span>semilla, preámbulo, reproducibilidad</span></a>
+								<a class="chip" href={u('parte-a/01-python/')}><b>1 · Python esencial</b><span>estructuras, funciones, POO, generadores</span></a>
+								<a class="chip" href={u('parte-a/02-numpy/')}><b>2 · NumPy</b><span>vectorización, broadcasting, álgebra lineal</span></a>
+								<a class="chip" href={u('parte-a/03-pandas/')}><b>3 · pandas</b><span>loc/iloc, groupby, merge, faltantes</span></a>
+							</div>
+						</div>
+					</details>
+					<details class="acc">
+						<summary
+							><span class="num">B</span><span class="ttl">Conceptos transversales</span><span
+								class="chev">⌄</span
+							></summary
+						>
+						<div class="acc-body">
+							<p>
+								Las ideas que aplican a todo modelo — el cemento conceptual antes de cualquier
+								algoritmo.
+							</p>
+							<div class="sub">
+								<a class="chip" href={u('parte-b/04-que-es-ml/')}><b>4 · ¿Qué es ML?</b><span>Mitchell, notación, sesgo–varianza</span></a>
+								<a class="chip" href={u('parte-b/05-diseno-experimental/')}><b>5 · Diseño experimental</b><span>splits, CV, fugas de datos</span></a>
+								<a class="chip" href={u('parte-b/06-metricas/')}><b>6 · Métricas</b><span>confusión, ROC, calibración, baselines</span></a>
+								<a class="chip" href={u('parte-b/07-regularizacion/')}><b>7 · Regularización</b><span>L1/L2, geometría, lectura bayesiana</span></a>
+							</div>
+						</div>
+					</details>
+					<details class="acc">
+						<summary
+							><span class="num">C</span><span class="ttl">Los 11 algoritmos del curso</span><span
+								class="chev">⌄</span
+							></summary
+						>
+						<div class="acc-body">
+							<p>
+								Cada algoritmo con intuición, matemática completa, implementación desde cero y
+								criterio de cuándo usarlo.
+							</p>
+							<div class="sub">
+								<a class="chip" href={u('parte-c/08-regresion-lineal/')}><b>8 · Regresión lineal</b><span>ecuación normal y gradiente</span></a>
+								<a class="chip" href={u('parte-c/09-regresion-logistica/')}><b>9 · Logística</b><span>sigmoide, odds, entropía cruzada</span></a>
+								<a class="chip" href={u('parte-c/10-naive-bayes/')}><b>10 · Naive Bayes</b><span>Bayes, Laplace, texto</span></a>
+								<a class="chip" href={u('parte-c/11-perceptron-adaline/')}><b>11 · Perceptrón y Adaline</b><span>las primeras neuronas</span></a>
+								<a class="chip" href={u('parte-c/12-redes-poco-profundas/')}><b>12 · Redes poco profundas</b><span>backprop, activaciones</span></a>
+								<a class="chip" href={u('parte-c/13-redes-modernas/')}><b>13 · Redes modernas</b><span>CNN, optimizadores, Transformers</span></a>
+								<a class="chip" href={u('parte-c/14-arboles-ensambles/')}><b>14 · Árboles y ensambles</b><span>Gini, bagging, boosting</span></a>
+								<a class="chip" href={u('parte-c/15-kmedias-jerarquico/')}><b>15 · k-medias y jerárquico</b><span>Lloyd, codo, silueta, dendrograma</span></a>
+								<a class="chip" href={u('parte-c/16-gmm-dbscan/')}><b>16 · GMM y DBSCAN</b><span>EM, BIC, densidad</span></a>
+							</div>
+						</div>
+					</details>
+					<details class="acc">
+						<summary
+							><span class="num">D</span><span class="ttl">Complementos y cierre</span><span
+								class="chev">⌄</span
+							></summary
+						>
+						<div class="acc-body">
+							<p>El proyecto integrador y el material de consulta que queda para siempre.</p>
+							<div class="sub">
+								<a class="chip" href={u('parte-d/17-pca-svm/')}><b>17 · PCA y SVM</b><span>varianza, margen, kernel</span></a>
+								<a class="chip" href={u('parte-d/18-caso-churn/')}><b>18 · Caso churn</b><span>end-to-end con umbral de negocio</span></a>
+								<a class="chip" href={u('parte-d/19-cheat-sheet/')}><b>19 · Cheat sheet</b><span>qué algoritmo, qué métrica</span></a>
+								<a class="chip" href={u('parte-d/20-ejercicios/')}><b>20 · Ejercicios</b><span>integradores, con solución</span></a>
+								<a class="chip" href={u('parte-d/21-glosario/')}><b>21 · Glosario</b><span>español–inglés + referencias</span></a>
+								<a class="chip" href={u('parte-d/22-recetario/')}><b>22 · Recetario sklearn</b><span>recetas + diagnóstico</span></a>
+							</div>
+						</div>
+					</details>
+				</div>
+			</section>
+
+			<!-- PHILO -->
+			<section id="capstone" class="philo reveal">
+				<div class="sec-eyebrow" style="color:var(--accent)">El cierre</div>
+				<blockquote>
+					"Predecir bien el pasado no es entender. <span class="hl">Entender</span> exige preguntar
+					qué pasaría si interviniéramos."
+				</blockquote>
+				<cite>— Frontera del conocimiento · de Hume a Pearl: predicción vs. intervención</cite>
+			</section>
+
+			<!-- IDEAS -->
+			<section id="ideas">
+				<div class="reveal">
+					<div class="sec-eyebrow">Investigación</div>
+					<h2 class="sec-title">Ideas para una tesis.</h2>
+					<p class="sec-sub">
+						En el cruce de causal ML, econometría y marketing analytics. Se desarrollan con fuentes
+						verificables en la <a href={u('frontera/')} style="color:var(--accent)">Frontera del conocimiento</a>.
+					</p>
+				</div>
+				<div class="ideas reveal">
+					<div class="idea">
+						<span class="ix">01</span>
+						<div>
+							<div class="it">Invariancia causal para transportar políticas</div>
+							<div class="id">
+								Aprender qué mecanismos son invariantes entre regiones, en vez de asumir que un
+								efecto se traslada. Convierte la transportabilidad en algo estimable.
+							</div>
+						</div>
+						<span class="badge warm">Original</span>
+					</div>
+					<div class="idea">
+						<span class="ix">02</span>
+						<div>
+							<div class="it">La "vitalidad" como constructo causal, no factorial</div>
+							<div class="id">
+								Redefinir el constructo por su papel causal —qué lo mueve y qué produce— en vez de
+								por varianza compartida. Une validez de constructo con causal ML.
+							</div>
+						</div>
+						<span class="badge warm">Original</span>
+					</div>
+					<div class="idea">
+						<span class="ix">03</span>
+						<div>
+							<div class="it">El problema de la clase de referencia, formalizado</div>
+							<div class="id">
+								Tratar la elección de subgrupos en CATE como parte de la inferencia: buscar
+								particiones estables bajo perturbación.
+							</div>
+						</div>
+						<span class="badge warm">Original</span>
+					</div>
+					<div class="idea">
+						<span class="ix">04</span>
+						<div>
+							<div class="it">LLM como prior bayesiano sobre el DAG, validado con DML</div>
+							<div class="id">
+								Usar el conocimiento del modelo para proponer estructura causal, actualizarla con
+								datos y medir cuánto aporta cada uno.
+							</div>
+						</div>
+						<span class="badge warm">Original</span>
+					</div>
+					<div class="idea">
+						<span class="ix">05</span>
+						<div>
+							<div class="it">Causal representation learning</div>
+							<div class="id">
+								Descubrir variables causales latentes desde datos crudos junto a su grafo. El
+								programa de Schölkopf — frontera activa.
+							</div>
+						</div>
+						<span class="badge">En exploración</span>
+					</div>
+					<div class="idea">
+						<span class="ix">06</span>
+						<div>
+							<div class="it">Double ML con dependencia espacial y temporal</div>
+							<div class="id">
+								Extender las garantías de inferencia de DML a datos demográficos con estructura —
+								frente abierto.
+							</div>
+						</div>
+						<span class="badge">En exploración</span>
+					</div>
+				</div>
+			</section>
+
+			<!-- NEGOCIO -->
+			<section id="negocio">
+				<div class="reveal">
+					<div class="sec-eyebrow" style="color:var(--accent-3)">Teoría → negocio</div>
+					<h2 class="sec-title">Donde la frontera<br />se vuelve producto.</h2>
+					<p class="sec-sub">
+						La teoría aplicada atravesó tres olas. Entender la secuencia te dice dónde está el valor
+						— y por qué la causalidad es lo defensible.
+					</p>
+				</div>
+
+				<div class="waves reveal">
+					<div class="wave">
+						<div class="w-n">OLA 1</div>
+						<h4>Predicción</h4>
+						<p>
+							ML supervisado clásico: estimar Y dado X. Creó valor, pero se commoditizó —
+							cualquiera entrena un modelo.
+						</p>
+					</div>
+					<div class="wave live">
+						<span class="badge-now">ahora</span>
+						<div class="w-n">OLA 2</div>
+						<h4>Generación</h4>
+						<p>
+							Foundation models que producen lenguaje, código, contenido. La ola actual; el valor
+							migró a la capa de aplicación.
+						</p>
+					</div>
+					<div class="wave">
+						<div class="w-n">OLA 3</div>
+						<h4>Decisión y agencia</h4>
+						<p>
+							Causal + RL + agentes: modelos que <i>actúan</i> para optimizar un objetivo. La
+							frontera, y el valor de la próxima década.
+						</p>
+					</div>
+				</div>
+				<div class="moat reveal">
+					<b>El foso defensivo:</b> el modelo base es commodity (todos acceden por API). Lo que no se
+					commoditiza son tus <b>datos propietarios</b>, tu <b>workflow de dominio</b> y la
+					<b>causalidad</b> — saber qué intervención produce qué resultado. El cruce causal + LLM vive
+					justo entre las olas 2 y 3.
+				</div>
+
+				<div class="theses reveal">
+					<div class="thesis">
+						<div class="tn">TESIS DE VALOR 01</div>
+						<h4>Causal-as-a-Service</h4>
+						<p>
+							Estimar efectos causales sobre los datos que la empresa ya tiene, cuando el A/B test
+							es caro o imposible — con análisis de sensibilidad honesto sobre los supuestos.
+						</p>
+					</div>
+					<div class="thesis">
+						<div class="tn">TESIS DE VALOR 02</div>
+						<h4>Legaltech causal</h4>
+						<p>
+							LLMs que leen texto legal + estructura causal que modela consecuencias jurídicas.
+							Dominio enorme y mal servido en Latinoamérica; foso = datos legales locales.
+						</p>
+					</div>
+					<div class="thesis">
+						<div class="tn">TESIS DE VALOR 03</div>
+						<h4>Optimización de políticas</h4>
+						<p>
+							Estimar para quién funciona cada intervención (CATE/uplift) y optimizar la
+							asignación. De promedios ciegos a precisión medible — política y filantropía.
+						</p>
+					</div>
+				</div>
+			</section>
+
+			<!-- FINAL -->
+			<section class="final reveal">
+				<h2>El mapa está completo.<br /><span class="grad">Falta caminarlo.</span></h2>
+				<p>
+					Ninguna página más lo mejora tanto como abrir el editor y correr la primera estimación que
+					se rompe.
+				</p>
+				<a href={u('como-usar/')} class="btn btn-primary">Abrir el manual →</a>
+			</section>
+		</div>
+
+		<footer>
+			<div class="wrap">
+				<p>Notas de Machine Learning · De Data Analyst a ML Engineer · Manuel Oviedo</p>
+				<p class="wf">
+					<a href="https://www.linkedin.com/in/manueloviedo-marketing" target="_blank" rel="noopener">LinkedIn</a>
+					&nbsp;·&nbsp; hecho con Astro + Starlight
+				</p>
+			</div>
+		</footer>
+
+		<script>
+			// Reveal on scroll
+			const io = new IntersectionObserver(
+				(es) => {
+					es.forEach((e) => {
+						if (e.isIntersecting) {
+							e.target.classList.add('in');
+							io.unobserve(e.target);
+						}
+					});
+				},
+				{ threshold: 0.12, rootMargin: '0px 0px -8% 0px' }
+			);
+			document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+			// Scrollspy
+			const secs = [...document.querySelectorAll('section[id]')];
+			const links = new Map(
+				[...document.querySelectorAll('.nav-links a')]
+					.filter((a) => (a.getAttribute('href') || '').startsWith('#'))
+					.map((a) => [a.getAttribute('href').slice(1), a])
+			);
+			const spy = new IntersectionObserver(
+				(es) => {
+					es.forEach((e) => {
+						if (e.isIntersecting) {
+							links.forEach((l) => l.classList.remove('active'));
+							const l = links.get(e.target.id);
+							if (l) l.classList.add('active');
+						}
+					});
+				},
+				{ rootMargin: '-45% 0px -50% 0px' }
+			);
+			secs.forEach((s) => {
+				if (links.has(s.id)) spy.observe(s);
+			});
+		</script>
+
+		<style>
+			:root {
+				--bg: #000000;
+				--bg-elev: #0a0a0c;
+				--surface: #111114;
+				--surface-2: #16161a;
+				--hairline: rgba(255, 255, 255, 0.08);
+				--hairline-strong: rgba(255, 255, 255, 0.15);
+				--text: #f5f5f7;
+				--text-dim: #a1a1a6;
+				--text-faint: #6e6e73;
+				--accent: #0a84ff;
+				--accent-2: #5e5ce6;
+				--accent-3: #30d158;
+				--accent-warm: #ff9f0a;
+				--accent-pink: #bf5af2;
+				--max: 1120px;
+				--r: 22px;
+				--nav-h: 54px;
+				--sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
+					'Helvetica Neue', Helvetica, Arial, sans-serif;
+				--serif: 'New York', 'Georgia', ui-serif, serif;
+				--mono: 'SF Mono', ui-monospace, 'JetBrains Mono', 'Menlo', monospace;
+			}
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+			}
+			html {
+				scroll-behavior: smooth;
+				-webkit-font-smoothing: antialiased;
+				text-rendering: optimizeLegibility;
+			}
+			body {
+				background: var(--bg);
+				color: var(--text);
+				font-family: var(--sans);
+				line-height: 1.5;
+				letter-spacing: -0.01em;
+				overflow-x: hidden;
+			}
+			.aurora {
+				position: fixed;
+				inset: 0;
+				z-index: 0;
+				pointer-events: none;
+				overflow: hidden;
+			}
+			.aurora::before,
+			.aurora::after {
+				content: '';
+				position: absolute;
+				border-radius: 50%;
+				filter: blur(120px);
+				opacity: 0.5;
+			}
+			.aurora::before {
+				width: 720px;
+				height: 720px;
+				left: -160px;
+				top: -220px;
+				background: radial-gradient(circle at 30% 30%, rgba(10, 132, 255, 0.55), transparent 60%);
+				animation: drift1 22s ease-in-out infinite alternate;
+			}
+			.aurora::after {
+				width: 640px;
+				height: 640px;
+				right: -180px;
+				top: 420px;
+				background: radial-gradient(circle at 70% 40%, rgba(94, 92, 230, 0.5), transparent 60%);
+				animation: drift2 26s ease-in-out infinite alternate;
+			}
+			@keyframes drift1 {
+				to {
+					transform: translate(120px, 80px) scale(1.1);
+				}
+			}
+			@keyframes drift2 {
+				to {
+					transform: translate(-100px, -60px) scale(1.15);
+				}
+			}
+			.grain {
+				position: fixed;
+				inset: 0;
+				z-index: 1;
+				pointer-events: none;
+				opacity: 0.04;
+				background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+			}
+			.wrap {
+				position: relative;
+				z-index: 2;
+				max-width: var(--max);
+				margin: 0 auto;
+				padding: 0 28px;
+			}
+			nav {
+				position: fixed;
+				top: 0;
+				left: 0;
+				right: 0;
+				z-index: 50;
+				backdrop-filter: saturate(180%) blur(20px);
+				-webkit-backdrop-filter: saturate(180%) blur(20px);
+				background: rgba(0, 0, 0, 0.55);
+				border-bottom: 1px solid var(--hairline);
+			}
+			.nav-in {
+				max-width: var(--max);
+				margin: 0 auto;
+				padding: 13px 28px;
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+			}
+			.brand {
+				font-size: 15px;
+				font-weight: 600;
+				letter-spacing: -0.02em;
+				text-decoration: none;
+				color: var(--text);
+			}
+			.brand span {
+				color: var(--text-faint);
+				font-weight: 400;
+			}
+			.nav-links {
+				display: flex;
+				gap: 8px;
+			}
+			.nav-links a {
+				position: relative;
+				color: var(--text-dim);
+				text-decoration: none;
+				font-size: 13.5px;
+				font-weight: 450;
+				padding: 6px 14px;
+				border-radius: 980px;
+				transition: color 0.25s, background 0.25s;
+			}
+			.nav-links a:hover {
+				color: var(--text);
+			}
+			.nav-links a.active {
+				color: var(--text);
+				background: rgba(255, 255, 255, 0.08);
+			}
+			@media (max-width: 760px) {
+				.nav-links a {
+					display: none;
+				}
+				/* en móvil el nav conserva un único CTA al manual */
+				.nav-links a.nav-cta {
+					display: inline-block;
+					color: var(--text);
+					background: rgba(10, 132, 255, 0.18);
+					border: 1px solid rgba(10, 132, 255, 0.4);
+				}
+				.brand span {
+					display: none;
+				}
+				.hero-stats {
+					gap: 30px;
+				}
+			}
+			section {
+				scroll-margin-top: calc(var(--nav-h) + 24px);
+				padding: 118px 0;
+				position: relative;
+			}
+			header {
+				min-height: 100vh;
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
+				padding: 140px 0 100px;
+				scroll-margin-top: 0;
+			}
+			.eyebrow {
+				font-size: 13px;
+				font-weight: 590;
+				letter-spacing: 0.12em;
+				text-transform: uppercase;
+				color: var(--accent);
+				margin-bottom: 26px;
+				animation: rise 0.9s 0.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+			}
+			h1 {
+				font-size: clamp(44px, 8.5vw, 104px);
+				font-weight: 680;
+				line-height: 0.98;
+				letter-spacing: -0.035em;
+				margin-bottom: 30px;
+			}
+			h1 .line {
+				display: block;
+				animation: rise 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+			}
+			h1 .line:nth-child(1) {
+				animation-delay: 0.18s;
+			}
+			h1 .line:nth-child(2) {
+				animation-delay: 0.3s;
+			}
+			h1 .grad {
+				background: linear-gradient(100deg, #fff 10%, var(--accent) 55%, var(--accent-2) 90%);
+				-webkit-background-clip: text;
+				background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+			.lede {
+				font-size: clamp(18px, 2.4vw, 23px);
+				color: var(--text-dim);
+				max-width: 620px;
+				line-height: 1.45;
+				font-weight: 400;
+				letter-spacing: -0.015em;
+				animation: rise 1s 0.44s cubic-bezier(0.16, 1, 0.3, 1) both;
+			}
+			.lede .mono {
+				font-family: var(--mono);
+				font-size: 0.9em;
+				color: var(--text);
+			}
+			.cta-row {
+				margin-top: 42px;
+				display: flex;
+				gap: 14px;
+				flex-wrap: wrap;
+				animation: rise 1s 0.58s cubic-bezier(0.16, 1, 0.3, 1) both;
+			}
+			.btn {
+				display: inline-flex;
+				align-items: center;
+				gap: 8px;
+				padding: 14px 26px;
+				border-radius: 980px;
+				font-size: 15px;
+				font-weight: 550;
+				text-decoration: none;
+				transition: transform 0.25s, background 0.25s, border-color 0.25s;
+				letter-spacing: -0.01em;
+			}
+			.btn-primary {
+				background: var(--accent);
+				color: #fff;
+			}
+			.btn-primary:hover {
+				transform: scale(1.04);
+				background: #3a9bff;
+			}
+			.btn-ghost {
+				background: transparent;
+				color: var(--text);
+				border: 1px solid var(--hairline-strong);
+			}
+			.btn-ghost:hover {
+				border-color: var(--text);
+				transform: scale(1.04);
+			}
+			@keyframes rise {
+				from {
+					opacity: 0;
+					transform: translateY(28px);
+				}
+				to {
+					opacity: 1;
+					transform: none;
+				}
+			}
+			.hero-stats {
+				display: flex;
+				gap: 54px;
+				margin-top: 90px;
+				flex-wrap: wrap;
+				animation: rise 1s 0.72s cubic-bezier(0.16, 1, 0.3, 1) both;
+			}
+			.stat .num {
+				font-size: 40px;
+				font-weight: 640;
+				letter-spacing: -0.03em;
+				line-height: 1;
+			}
+			.stat .lbl {
+				font-size: 13.5px;
+				color: var(--text-faint);
+				margin-top: 8px;
+			}
+			.stat .num .accent {
+				color: var(--accent-3);
+			}
+			.sec-eyebrow {
+				font-size: 13px;
+				font-weight: 590;
+				letter-spacing: 0.1em;
+				text-transform: uppercase;
+				color: var(--accent-2);
+				margin-bottom: 18px;
+			}
+			.sec-title {
+				font-size: clamp(30px, 4.4vw, 52px);
+				font-weight: 660;
+				letter-spacing: -0.03em;
+				line-height: 1.04;
+				margin-bottom: 20px;
+			}
+			.sec-sub {
+				font-size: 19px;
+				color: var(--text-dim);
+				max-width: 640px;
+				line-height: 1.5;
+				font-weight: 400;
+			}
+			.reveal {
+				opacity: 0;
+				transform: translateY(34px);
+				transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+					transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+			}
+			.reveal.in {
+				opacity: 1;
+				transform: none;
+			}
+			.parts {
+				display: grid;
+				grid-template-columns: repeat(12, 1fr);
+				gap: 18px;
+				margin-top: 54px;
+			}
+			.card {
+				background: linear-gradient(180deg, var(--surface) 0%, var(--bg-elev) 100%);
+				border: 1px solid var(--hairline);
+				border-radius: var(--r);
+				padding: 30px;
+				position: relative;
+				overflow: hidden;
+				transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s;
+				text-decoration: none;
+				display: block;
+			}
+			.card::after {
+				content: '';
+				position: absolute;
+				inset: 0;
+				border-radius: var(--r);
+				padding: 1px;
+				background: linear-gradient(140deg, rgba(255, 255, 255, 0.18), transparent 42%);
+				-webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+				-webkit-mask-composite: xor;
+				mask-composite: exclude;
+				opacity: 0;
+				transition: opacity 0.4s;
+			}
+			.card:hover {
+				transform: translateY(-6px);
+				border-color: var(--hairline-strong);
+			}
+			.card:hover::after {
+				opacity: 1;
+			}
+			.card .pn {
+				font-family: var(--mono);
+				font-size: 12.5px;
+				color: var(--text-faint);
+				letter-spacing: 0.04em;
+			}
+			.card h3 {
+				font-size: 22px;
+				font-weight: 600;
+				letter-spacing: -0.02em;
+				margin: 14px 0 12px;
+				line-height: 1.14;
+				color: var(--text);
+			}
+			.card p {
+				font-size: 14.5px;
+				color: var(--text-dim);
+				line-height: 1.55;
+			}
+			.card .tags {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 7px;
+				margin-top: 18px;
+			}
+			.tag {
+				font-size: 11.5px;
+				color: var(--text-dim);
+				background: var(--surface-2);
+				border: 1px solid var(--hairline);
+				border-radius: 980px;
+				padding: 4px 11px;
+			}
+			.card .dot {
+				position: absolute;
+				top: 30px;
+				right: 30px;
+				width: 9px;
+				height: 9px;
+				border-radius: 50%;
+			}
+			.c-7 {
+				grid-column: span 7;
+			}
+			.c-5 {
+				grid-column: span 5;
+			}
+			.c-12 {
+				grid-column: span 12;
+			}
+			@media (max-width: 860px) {
+				.parts > * {
+					grid-column: 1/-1 !important;
+				}
+			}
+			.detail {
+				margin-top: 64px;
+				border-top: 1px solid var(--hairline);
+			}
+			.detail-head {
+				font-size: 14px;
+				color: var(--text-faint);
+				letter-spacing: 0.06em;
+				text-transform: uppercase;
+				margin: 32px 0 6px;
+			}
+			details.acc {
+				border-bottom: 1px solid var(--hairline);
+			}
+			details.acc summary {
+				list-style: none;
+				cursor: pointer;
+				display: flex;
+				align-items: center;
+				gap: 20px;
+				padding: 24px 4px;
+				transition: padding-left 0.35s, background 0.35s;
+			}
+			details.acc summary::-webkit-details-marker {
+				display: none;
+			}
+			details.acc summary:hover {
+				padding-left: 14px;
+				background: linear-gradient(90deg, rgba(255, 255, 255, 0.03), transparent);
+			}
+			.acc .num {
+				font-family: var(--mono);
+				font-size: 13px;
+				color: var(--accent);
+				min-width: 42px;
+			}
+			.acc .ttl {
+				font-size: 21px;
+				font-weight: 560;
+				letter-spacing: -0.02em;
+				flex: 1;
+			}
+			.acc .chev {
+				color: var(--text-faint);
+				transition: transform 0.35s;
+				font-size: 18px;
+			}
+			details.acc[open] .chev {
+				transform: rotate(180deg);
+				color: var(--text);
+			}
+			.acc-body {
+				padding: 0 4px 26px 62px;
+				overflow: hidden;
+			}
+			.acc-body p {
+				color: var(--text-dim);
+				font-size: 15px;
+				line-height: 1.6;
+				margin-bottom: 14px;
+				max-width: 720px;
+			}
+			.acc-body .sub {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+				gap: 10px;
+				margin-top: 6px;
+			}
+			.acc-body .chip {
+				font-size: 13px;
+				color: var(--text);
+				background: var(--surface-2);
+				border: 1px solid var(--hairline);
+				border-radius: 12px;
+				padding: 11px 14px;
+				line-height: 1.4;
+				text-decoration: none;
+				transition: border-color 0.3s, transform 0.3s;
+				display: block;
+			}
+			.acc-body .chip:hover {
+				border-color: var(--accent);
+				transform: translateY(-2px);
+			}
+			.acc-body .chip b {
+				font-weight: 560;
+			}
+			.acc-body .chip span {
+				color: var(--text-faint);
+				display: block;
+				font-size: 11.5px;
+				margin-top: 2px;
+			}
+			@media (max-width: 600px) {
+				.acc-body {
+					padding-left: 8px;
+				}
+			}
+			.philo {
+				text-align: center;
+				padding: 140px 0;
+			}
+			.philo blockquote {
+				font-family: var(--serif);
+				font-size: clamp(26px, 4vw, 44px);
+				font-weight: 500;
+				font-style: italic;
+				line-height: 1.22;
+				letter-spacing: -0.02em;
+				max-width: 880px;
+				margin: 0 auto;
+				color: var(--text);
+			}
+			.philo blockquote .hl {
+				color: var(--accent);
+			}
+			.philo cite {
+				display: block;
+				margin-top: 30px;
+				font-size: 14px;
+				color: var(--text-faint);
+				font-style: normal;
+				letter-spacing: 0.02em;
+			}
+			.ideas {
+				margin-top: 50px;
+				border-top: 1px solid var(--hairline);
+			}
+			.idea {
+				display: grid;
+				grid-template-columns: 56px 1fr auto;
+				gap: 22px;
+				align-items: baseline;
+				padding: 26px 6px;
+				border-bottom: 1px solid var(--hairline);
+				transition: padding-left 0.35s, background 0.35s;
+			}
+			.idea:hover {
+				padding-left: 16px;
+				background: linear-gradient(90deg, rgba(255, 255, 255, 0.03), transparent);
+			}
+			.idea .ix {
+				font-family: var(--mono);
+				font-size: 14px;
+				color: var(--accent);
+			}
+			.idea .it {
+				font-size: 19px;
+				font-weight: 540;
+				letter-spacing: -0.02em;
+			}
+			.idea .id {
+				font-size: 14px;
+				color: var(--text-dim);
+				margin-top: 7px;
+				line-height: 1.5;
+				max-width: 680px;
+			}
+			.idea .badge {
+				font-size: 11.5px;
+				color: var(--accent-3);
+				border: 1px solid rgba(48, 209, 88, 0.35);
+				border-radius: 980px;
+				padding: 4px 12px;
+				white-space: nowrap;
+			}
+			.idea .badge.warm {
+				color: var(--accent-warm);
+				border-color: rgba(255, 159, 10, 0.35);
+			}
+			.waves {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 16px;
+				margin-top: 54px;
+			}
+			.wave {
+				background: linear-gradient(180deg, var(--surface), var(--bg-elev));
+				border: 1px solid var(--hairline);
+				border-radius: 18px;
+				padding: 26px;
+				position: relative;
+			}
+			.wave .w-n {
+				font-family: var(--mono);
+				font-size: 12px;
+				color: var(--text-faint);
+			}
+			.wave h4 {
+				font-size: 19px;
+				font-weight: 600;
+				letter-spacing: -0.02em;
+				margin: 8px 0 8px;
+			}
+			.wave p {
+				font-size: 13.5px;
+				color: var(--text-dim);
+				line-height: 1.5;
+			}
+			.wave.live {
+				border-color: rgba(10, 132, 255, 0.4);
+				box-shadow: 0 0 0 1px rgba(10, 132, 255, 0.15), 0 20px 60px -30px rgba(10, 132, 255, 0.5);
+			}
+			.wave .badge-now {
+				position: absolute;
+				top: 22px;
+				right: 22px;
+				font-size: 10.5px;
+				color: var(--accent);
+				border: 1px solid rgba(10, 132, 255, 0.4);
+				border-radius: 980px;
+				padding: 3px 9px;
+			}
+			@media (max-width: 760px) {
+				.waves {
+					grid-template-columns: 1fr;
+				}
+			}
+			@media (max-width: 380px) {
+				.idea {
+					grid-template-columns: 44px 1fr;
+					gap: 14px;
+				}
+				.idea .badge {
+					grid-column: 2;
+					justify-self: start;
+					margin-top: 8px;
+				}
+			}
+			.moat {
+				margin-top: 18px;
+				padding: 22px 26px;
+				border-radius: 16px;
+				border: 1px solid var(--hairline);
+				background: var(--surface);
+				font-size: 15px;
+				color: var(--text-dim);
+				line-height: 1.55;
+			}
+			.moat b {
+				color: var(--text);
+			}
+			.theses {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 16px;
+				margin-top: 30px;
+			}
+			.thesis {
+				background: linear-gradient(180deg, var(--surface), var(--bg-elev));
+				border: 1px solid var(--hairline);
+				border-radius: 18px;
+				padding: 28px;
+				transition: transform 0.4s, border-color 0.4s;
+			}
+			.thesis:hover {
+				transform: translateY(-5px);
+				border-color: var(--hairline-strong);
+			}
+			.thesis .tn {
+				font-family: var(--mono);
+				font-size: 11.5px;
+				color: var(--accent-3);
+				letter-spacing: 0.04em;
+			}
+			.thesis h4 {
+				font-size: 20px;
+				font-weight: 600;
+				letter-spacing: -0.02em;
+				margin: 12px 0 10px;
+			}
+			.thesis p {
+				font-size: 14px;
+				color: var(--text-dim);
+				line-height: 1.55;
+			}
+			@media (max-width: 760px) {
+				.theses {
+					grid-template-columns: 1fr;
+				}
+			}
+			.final {
+				text-align: center;
+				padding: 140px 0 60px;
+			}
+			.final h2 {
+				font-size: clamp(34px, 6vw, 72px);
+				font-weight: 680;
+				letter-spacing: -0.035em;
+				line-height: 1.02;
+				margin-bottom: 24px;
+			}
+			.final h2 .grad {
+				background: linear-gradient(100deg, #fff, var(--accent-3));
+				-webkit-background-clip: text;
+				background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+			.final p {
+				font-size: 19px;
+				color: var(--text-dim);
+				max-width: 520px;
+				margin: 0 auto 38px;
+				line-height: 1.5;
+			}
+			footer {
+				border-top: 1px solid var(--hairline);
+				padding: 40px 0;
+				text-align: center;
+				position: relative;
+				z-index: 2;
+			}
+			footer p {
+				font-size: 12.5px;
+				color: var(--text-faint);
+			}
+			footer .wf {
+				margin-top: 8px;
+			}
+			footer .wf a {
+				color: var(--text-dim);
+				text-decoration: none;
+			}
+			@media (prefers-reduced-motion: reduce) {
+				* {
+					animation: none !important;
+					transition: none !important;
+				}
+				.reveal {
+					opacity: 1 !important;
+					transform: none !important;
+				}
+			}
+		</style>
+	</body>
+</html>

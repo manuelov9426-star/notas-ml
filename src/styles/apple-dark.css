@@ -1,0 +1,363 @@
+/* ================================================================
+   Tema Apple Dark · editorial — portado de manual_web_apple.html
+   Sobreescribe las custom properties de Starlight.
+   ================================================================ */
+
+/* Paleta única (se aplica igual en light y dark: el sitio es dark-only,
+   como el prototipo de portada) */
+:root,
+:root[data-theme='light'],
+:root[data-theme='dark'] {
+	/* tipografía del sistema, como el prototipo */
+	--sl-font:
+		-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
+		'Helvetica Neue', Helvetica, Arial, sans-serif;
+	--sl-font-mono: 'SF Mono', ui-monospace, 'JetBrains Mono', 'Menlo', monospace;
+
+	/* escala de grises Apple Dark */
+	--sl-color-white: #f5f5f7;
+	--sl-color-gray-1: #f0f0f2;
+	--sl-color-gray-2: #a1a1a6;
+	--sl-color-gray-3: #6e6e73;
+	--sl-color-gray-4: #3a3a3f;
+	--sl-color-gray-5: #16161a;
+	--sl-color-gray-6: #0a0a0c;
+	--sl-color-black: #000000;
+
+	/* acento azul Apple */
+	--sl-color-accent-low: #0a2a52;
+	--sl-color-accent: #0a84ff;
+	--sl-color-accent-high: #7fbfff;
+
+	--sl-color-text: #a1a1a6;
+	--sl-color-text-accent: #0a84ff;
+	--sl-color-bg: #000000;
+	--sl-color-bg-nav: rgba(0, 0, 0, 0.78);
+	--sl-color-bg-sidebar: #0a0a0c;
+	--sl-color-bg-inline-code: rgba(10, 132, 255, 0.08);
+	--sl-color-hairline: rgba(255, 255, 255, 0.08);
+	--sl-color-hairline-light: rgba(255, 255, 255, 0.08);
+	--sl-color-hairline-shade: rgba(255, 255, 255, 0.15);
+}
+
+/* dark-only: ocultar el selector de tema (el sitio tiene una sola piel) */
+starlight-theme-select {
+	display: none;
+}
+
+/* nav translúcido con blur, como el prototipo */
+header.header {
+	backdrop-filter: saturate(180%) blur(20px);
+	-webkit-backdrop-filter: saturate(180%) blur(20px);
+	border-bottom: 1px solid var(--sl-color-hairline);
+}
+
+/* titulares con el tracking apretado del prototipo */
+.sl-markdown-content h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3,
+h1[data-page-title] {
+	letter-spacing: -0.025em;
+	color: var(--sl-color-white);
+}
+
+/* prosa */
+.sl-markdown-content {
+	font-size: 15.5px;
+	line-height: 1.65;
+}
+.sl-markdown-content strong {
+	color: var(--sl-color-white);
+	font-weight: 600;
+}
+
+/* código inline azulado, como .mono del prototipo */
+.sl-markdown-content code:not(pre code) {
+	color: var(--sl-color-accent-high);
+	background: var(--sl-color-bg-inline-code);
+	border-radius: 5px;
+	padding: 1px 6px;
+}
+
+/* tablas estilo prototipo */
+.sl-markdown-content table {
+	font-size: 14px;
+}
+.sl-markdown-content th {
+	background: var(--sl-color-gray-5);
+	color: var(--sl-color-white);
+	font-weight: 560;
+	border: 1px solid var(--sl-color-hairline);
+}
+.sl-markdown-content td {
+	border: 1px solid var(--sl-color-hairline);
+	color: var(--sl-color-gray-2);
+}
+
+/* ---- las cajas del manual (asides), paleta del prototipo ---- */
+/* CONCEPTO CLAVE / DE LAS DIAPOSITIVAS → note (azul) */
+.starlight-aside--note {
+	background: rgba(10, 132, 255, 0.07);
+	border-color: rgba(10, 132, 255, 0.45);
+	--sl-color-asides-text-accent: #5fb0ff;
+}
+/* NIVEL EXPERTO → tip (verde) */
+.starlight-aside--tip {
+	background: rgba(48, 209, 88, 0.06);
+	border-color: rgba(48, 209, 88, 0.45);
+	--sl-color-asides-text-accent: #30d158;
+}
+/* ERROR TÍPICO → caution (ámbar) */
+.starlight-aside--caution {
+	background: rgba(255, 159, 10, 0.06);
+	border-color: rgba(255, 159, 10, 0.45);
+	--sl-color-asides-text-accent: #ff9f0a;
+}
+.starlight-aside {
+	border-radius: 14px;
+	border-inline-start-width: 3px;
+}
+
+/* ---- ejercicios: toggle "Ver solución" ---- */
+.sl-markdown-content details {
+	background: var(--sl-color-gray-6);
+	border: 1px solid var(--sl-color-hairline);
+	border-radius: 12px;
+	padding: 12px 16px;
+	margin-top: 12px;
+}
+.sl-markdown-content details summary {
+	cursor: pointer;
+	color: var(--sl-color-accent-high);
+	font-weight: 560;
+}
+.sl-markdown-content details[open] summary {
+	margin-bottom: 10px;
+}
+
+/* ---- figuras con leyenda ---- */
+.sl-markdown-content img {
+	border: 1px solid var(--sl-color-hairline);
+	border-radius: 10px;
+	display: block;
+	margin: 1.4em auto 0.5em;
+}
+.sl-markdown-content img + em,
+.sl-markdown-content p:has(> img) + p > em:only-child {
+	display: block;
+	text-align: center;
+	font-size: 0.86em;
+	color: var(--sl-color-gray-3);
+}
+
+/* ---- bloques de salida: la línea **Salida** pegada al bloque ---- */
+.sl-markdown-content p > strong:only-child {
+	font-size: 0.82em;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--sl-color-gray-3);
+}
+
+/* KaTeX legible en fondo oscuro */
+.katex {
+	font-size: 1.06em;
+}
+.katex-display {
+	overflow-x: auto;
+	overflow-y: hidden;
+	padding: 4px 0;
+}
+/* fórmulas inline largas: que hagan scroll en vez de desbordar en móvil */
+@media (max-width: 480px) {
+	.sl-markdown-content p .katex,
+	.sl-markdown-content li .katex {
+		display: inline-block;
+		max-width: 100%;
+		overflow-x: auto;
+		overflow-y: hidden;
+		vertical-align: middle;
+	}
+}
+
+/* ================================================================
+   Capa editorial dinámica — atmósfera, movimiento, navegación viva
+   ================================================================ */
+
+/* aurora tenue + grain sobre el área de contenido (más calmada que la
+   landing: aquí manda la legibilidad) */
+.main-frame {
+	position: relative;
+}
+.main-frame::before {
+	content: '';
+	position: fixed;
+	width: 720px;
+	height: 720px;
+	right: -200px;
+	top: -260px;
+	border-radius: 50%;
+	pointer-events: none;
+	z-index: 0;
+	filter: blur(130px);
+	opacity: 0.22;
+	background: radial-gradient(circle at 60% 35%, rgba(10, 132, 255, 0.55), transparent 62%);
+	animation: drift-a 26s ease-in-out infinite alternate;
+}
+.main-frame::after {
+	content: '';
+	position: fixed;
+	width: 560px;
+	height: 560px;
+	right: 240px;
+	bottom: -300px;
+	border-radius: 50%;
+	pointer-events: none;
+	z-index: 0;
+	filter: blur(130px);
+	opacity: 0.16;
+	background: radial-gradient(circle at 40% 60%, rgba(94, 92, 230, 0.5), transparent 62%);
+	animation: drift-b 32s ease-in-out infinite alternate;
+}
+@keyframes drift-a {
+	to {
+		transform: translate(-110px, 90px) scale(1.12);
+	}
+}
+@keyframes drift-b {
+	to {
+		transform: translate(90px, -70px) scale(1.08);
+	}
+}
+
+/* reveal-on-scroll: el JS marca .rv y añade .in al entrar en viewport */
+.rv {
+	opacity: 0;
+	transform: translateY(18px);
+	transition:
+		opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+		transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.rv.in {
+	opacity: 1;
+	transform: none;
+}
+
+/* las cajas cobran vida al pasar el cursor (lift del prototipo) */
+.starlight-aside {
+	transition:
+		transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+		border-color 0.35s,
+		box-shadow 0.35s;
+}
+.starlight-aside:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 18px 50px -28px rgba(0, 0, 0, 0.9);
+}
+
+/* h2 de sección con el número-ancla en azul al hacer hover */
+.sl-markdown-content h2 {
+	padding-top: 0.6em;
+	transition: color 0.3s;
+}
+
+/* ---- sidebar editorial: números en mono, activo con pill azul ---- */
+nav.sidebar .top-level > li > details > summary .group-label span {
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+	color: var(--sl-color-gray-3);
+}
+nav.sidebar a {
+	font-size: 14px;
+	border-radius: 980px;
+	transition: background 0.25s, color 0.25s;
+}
+nav.sidebar a:hover {
+	background: rgba(255, 255, 255, 0.06);
+	color: var(--sl-color-white);
+}
+nav.sidebar a[aria-current='page'] {
+	background: rgba(10, 132, 255, 0.16);
+	color: var(--sl-color-accent-high);
+	font-weight: 560;
+}
+
+/* ---- grid de cards para las páginas índice de cada Parte ---- */
+.cards-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 16px;
+	margin-top: 2rem;
+}
+@media (max-width: 720px) {
+	.cards-grid {
+		grid-template-columns: 1fr;
+	}
+}
+.scard {
+	display: block;
+	background: linear-gradient(180deg, #111114 0%, #0a0a0c 100%);
+	border: 1px solid var(--sl-color-hairline);
+	border-radius: 18px;
+	padding: 22px 24px;
+	text-decoration: none;
+	position: relative;
+	overflow: hidden;
+	transition:
+		transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+		border-color 0.4s;
+}
+.scard:hover {
+	transform: translateY(-5px);
+	border-color: var(--sl-color-hairline-shade);
+}
+.scard .sn {
+	font-family: var(--sl-font-mono);
+	font-size: 12px;
+	color: var(--sl-color-accent);
+	letter-spacing: 0.05em;
+}
+.scard h3 {
+	font-size: 18px;
+	font-weight: 600;
+	letter-spacing: -0.02em;
+	color: var(--sl-color-white);
+	margin: 8px 0 6px;
+	line-height: 1.2;
+}
+.scard p {
+	font-size: 13.5px;
+	color: var(--sl-color-gray-2);
+	line-height: 1.5;
+	margin: 0;
+}
+
+/* puntos de color por Parte en el sidebar (A verde, B azul, C violeta, D ámbar) */
+nav.sidebar .top-level > li > details summary .group-label span::before {
+	content: '';
+	display: inline-block;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	margin-right: 9px;
+	vertical-align: 1px;
+	background: var(--dot, #6e6e73);
+}
+nav.sidebar .top-level > li:nth-of-type(2) > details summary .group-label span::before { --dot: #30d158; }
+nav.sidebar .top-level > li:nth-of-type(3) > details summary .group-label span::before { --dot: #0a84ff; }
+nav.sidebar .top-level > li:nth-of-type(4) > details summary .group-label span::before { --dot: #5e5ce6; }
+nav.sidebar .top-level > li:nth-of-type(5) > details summary .group-label span::before { --dot: #ff9f0a; }
+
+/* paginación siguiente/anterior como cards del prototipo */
+.pagination-links a {
+	background: linear-gradient(180deg, #111114 0%, #0a0a0c 100%);
+	border: 1px solid var(--sl-color-hairline);
+	border-radius: 18px;
+	box-shadow: none;
+	transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s;
+}
+.pagination-links a:hover {
+	transform: translateY(-4px);
+	border-color: var(--sl-color-hairline-shade);
+}
