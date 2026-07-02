@@ -21,9 +21,9 @@ const revealScript = `
 // https://astro.build/config
 export default defineConfig({
 	// GitHub Pages: repo de proyecto bajo el usuario manuelov9426-star
-	// URL pública: https://manuelov9426-star.github.io/notas/
+	// URL pública: https://manuelov9426-star.github.io/notas-ml/
 	site: 'https://manuelov9426-star.github.io',
-	base: '/notas',
+	base: '/notas-ml',
 	markdown: {
 		// NOTA: en Astro 6 estas claves están deprecadas en favor de
 		// markdown.processor (unified). Siguen funcionando en toda la v6;

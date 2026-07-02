@@ -18,11 +18,11 @@ npm run preview    # sirve el build (la búsqueda solo funciona aquí, no en dev
 
 ## Publicar en GitHub Pages
 
-1. Crea el repositorio en GitHub (p. ej. `notas`) y sube este proyecto a la rama `main`.
+1. Crea el repositorio en GitHub (p. ej. `notas-ml`) y sube este proyecto a la rama `main`.
 2. En `astro.config.mjs`, descomenta y ajusta:
    ```js
    site: 'https://TU-USUARIO.github.io',
-   base: '/notas',
+   base: '/notas-ml',
    ```
    (Si el repo se llama `TU-USUARIO.github.io`, omite `base`.)
 3. En GitHub: **Settings → Pages → Source: "GitHub Actions"**.
